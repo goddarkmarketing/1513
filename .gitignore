@@ -52,10 +52,7 @@ supabase/.secrets.local.env
 next-env.d.ts
 
 # Local source assets (processed copies live in /public)
-/??/
-/?????/
-
-# Local source assets (processed copies live in /public)
+# Avoid /??/ patterns — they also ignore locale folders like th/, en/ on Pages deploys.
 รถ/
 รีวิว/
 line_oa_chat_*.jpg
