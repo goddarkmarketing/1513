@@ -49,9 +49,21 @@ export const useSettingsStore = create<SettingsState>()(
       migrate: (persistedState, version) => {
         const state = (persistedState ?? {}) as Partial<SettingsState>;
         const defaults = defaultSiteSettings();
+        const next = {
+          contact: {
+            ...defaults.contact,
+            ...(state.contact ?? {}),
+          },
+          payment: state.payment ?? defaults.payment,
+          charter: state.charter ?? defaults.charter,
+          cancelPolicy: state.cancelPolicy ?? defaults.cancelPolicy,
+          rentalDeposits: state.rentalDeposits ?? defaults.rentalDeposits,
+          staff: state.staff ?? [],
+          updatedAt: state.updatedAt ?? null,
+        };
         if (version < 2) {
           return {
-            ...state,
+            ...next,
             ...defaults,
             contact: {
               ...defaults.contact,
@@ -61,17 +73,12 @@ export const useSettingsStore = create<SettingsState>()(
               whatsapp: defaults.contact.whatsapp,
               line: defaults.contact.whatsapp,
             },
-            charter: state.charter ?? defaults.charter,
-            cancelPolicy: state.cancelPolicy ?? defaults.cancelPolicy,
-            rentalDeposits: state.rentalDeposits ?? defaults.rentalDeposits,
-            staff: state.staff ?? [],
             payment: defaults.payment,
-            updatedAt: state.updatedAt ?? null,
           };
         }
         if (version < 3) {
           return {
-            ...state,
+            ...next,
             contact: {
               ...defaults.contact,
               ...(state.contact ?? {}),
@@ -82,7 +89,7 @@ export const useSettingsStore = create<SettingsState>()(
             },
           };
         }
-        return state as SettingsState;
+        return next;
       },
       partialize: (state) => ({
         contact: state.contact,

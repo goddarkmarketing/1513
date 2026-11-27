@@ -31,7 +31,9 @@ export function quoteCharter(
   vehicleCode: VehicleCode,
   rates: { daily: number; hourly: number; hourlyMinHours: number }
 ): number {
-  const exact = charterExact[kind][vehicleCode];
+  const exact = (charterExact[kind] as Partial<Record<VehicleCode, number>>)[
+    vehicleCode
+  ];
   if (kind === "daily") {
     return exact ?? Math.round(rates.daily * (charterMultipliers[vehicleCode] ?? 1));
   }
