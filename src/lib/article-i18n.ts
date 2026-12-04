@@ -22,14 +22,14 @@ export function useArticleCopy() {
   const title = (slug: string) => {
     const body = getArticleBody(slug, locale);
     if (body) return body.title;
-    return t(`items.${slug}.title` as "items.krabi-airport-transfer-guide.title");
+    return t(`items.${slug}.title` as "items.phuket-airport-to-patong-taxi.title");
   };
 
   const excerpt = (slug: string) => {
     const body = getArticleBody(slug, locale);
     if (body) return body.excerpt;
     return t(
-      `items.${slug}.excerpt` as "items.krabi-airport-transfer-guide.excerpt"
+      `items.${slug}.excerpt` as "items.phuket-airport-to-patong-taxi.excerpt"
     );
   };
 
@@ -41,7 +41,7 @@ export function useArticleCopy() {
         .map((b) => b.text);
     }
     return CONTENT_KEYS.map((key) =>
-      t(`items.${slug}.${key}` as "items.krabi-airport-transfer-guide.p1")
+      t(`items.${slug}.${key}` as "items.phuket-airport-to-patong-taxi.p1")
     );
   };
 
