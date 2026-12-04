@@ -99,10 +99,10 @@ export const defaultSiteSettings = (): SiteSettings => ({
   },
   payment: {
     methods: {
-      "bank-transfer": true,
+      "bank-transfer": false,
       card: false,
-      promptpay: true,
-      cash: false,
+      promptpay: false,
+      cash: true,
     },
     banks: [
       {

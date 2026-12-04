@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { PublicImage } from "@/components/shared/public-image";
 import {
@@ -58,6 +58,7 @@ const methodCopyKey: Record<
   cash: { label: "cash", desc: "cashDesc" },
 };
 
+/** Cash on arrival only — Phuket Links Taxi Tour default for client bookings. */
 const PLAN_OPTIONS: {
   value: PaymentPlan;
   label: "planPayDriver" | "planDeposit" | "planFull";
@@ -67,16 +68,6 @@ const PLAN_OPTIONS: {
     value: "pay-driver",
     label: "planPayDriver",
     desc: "planPayDriverDesc",
-  },
-  {
-    value: "deposit",
-    label: "planDeposit",
-    desc: "planDepositDesc",
-  },
-  {
-    value: "full",
-    label: "planFull",
-    desc: "planFullDesc",
   },
 ];
 
@@ -279,6 +270,12 @@ export function PaymentSection({
   const isPayDriver = paymentPlan === "pay-driver";
   const showOnlineChannels =
     paymentPlan === "deposit" || paymentPlan === "full";
+
+  useEffect(() => {
+    if (paymentPlan !== "pay-driver") {
+      onPaymentPlanChange("pay-driver");
+    }
+  }, [paymentPlan, onPaymentPlanChange]);
 
   const balanceDue =
     fullAmount != null ? Math.max(0, fullAmount - amount) : 0;

@@ -11,7 +11,7 @@ export const siteConfig = {
   facebook: "https://www.facebook.com/Krabilinkstaxi",
   /** @deprecated use whatsapp */
   line: "+66 62 616 8861",
-  address: "Krabi Town, Krabi 81000, Thailand",
+  address: "Phuket Town, Phuket 83000, Thailand",
 };
 
 /** href + Nav.* message key for i18n */

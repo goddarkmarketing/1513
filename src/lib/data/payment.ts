@@ -31,8 +31,8 @@ export const paymentMethodOptions: {
   },
   {
     value: "cash",
-    label: "Cash to driver",
-    description: "Pay in THB when you meet the driver.",
+    label: "Cash on arrival (100%)",
+    description: "Pay in full in Thai Baht to the driver at pickup in Phuket.",
   },
 ];
 

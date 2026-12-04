@@ -45,7 +45,7 @@ export const useSettingsStore = create<SettingsState>()(
     }),
     {
       name: "klt-settings",
-      version: 3,
+      version: 5,
       migrate: (persistedState, version) => {
         const state = (persistedState ?? {}) as Partial<SettingsState>;
         const defaults = defaultSiteSettings();
@@ -72,6 +72,7 @@ export const useSettingsStore = create<SettingsState>()(
               email: defaults.contact.email,
               whatsapp: defaults.contact.whatsapp,
               line: defaults.contact.whatsapp,
+              address: defaults.contact.address,
             },
             payment: defaults.payment,
           };
@@ -86,6 +87,26 @@ export const useSettingsStore = create<SettingsState>()(
               email: defaults.contact.email,
               whatsapp: defaults.contact.whatsapp,
               line: defaults.contact.whatsapp,
+              address: defaults.contact.address,
+            },
+          };
+        }
+        if (version < 4) {
+          return {
+            ...next,
+            contact: {
+              ...next.contact,
+              address: defaults.contact.address,
+            },
+          };
+        }
+        if (version < 5) {
+          return {
+            ...next,
+            payment: {
+              ...defaults.payment,
+              ...(state.payment ?? {}),
+              methods: defaults.payment.methods,
             },
           };
         }

@@ -21,7 +21,6 @@ import { PriceChecker } from "@/components/home/price-checker";
 import { HomeFleet } from "@/components/home/home-fleet";
 import { HomeArticles } from "@/components/home/home-articles";
 import { HomeReviews } from "@/components/home/home-reviews";
-import { HomeTravelHubs } from "@/components/home/home-travel-hubs";
 import { HomeContactForm } from "@/components/home/home-contact-form";
 import { PublicImage } from "@/components/shared/public-image";
 import { Link } from "@/i18n/navigation";
@@ -162,7 +161,6 @@ export function HomePage() {
       <HomeFleet />
       <HomeReviews />
       <HomeArticles />
-      <HomeTravelHubs />
 
       <section className="bg-[#F4F8FC] text-[#101828]">
         <div className="mx-auto grid max-w-[1280px] items-stretch gap-8 px-5 py-12 lg:grid-cols-2 lg:gap-12 lg:px-8 lg:py-16">

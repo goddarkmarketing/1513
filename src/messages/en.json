@@ -40,23 +40,23 @@
     "bn": "BN"
   },
   "MeetingPoint": {
-    "eyebrow": "Krabi Airport meeting points",
+    "eyebrow": "Phuket Airport meeting point",
     "title": "Where we meet you",
-    "subtitle": "Domestic flights: Door 15. International flights: Door 16. After you exit, look left — your driver waits with your name on a sign.",
+    "subtitle": "At Phuket Airport, your driver waits at arrivals with a name sign — share your flight number when booking.",
     "door": "Door {n}",
     "domesticLabel": "Domestic",
     "internationalLabel": "International",
-    "domesticHint": "After a domestic flight, collect your bags and exit at Door 15. Look left.",
-    "internationalHint": "After immigration and baggage, exit at Door 16. Look left.",
+    "domesticHint": "After a domestic flight, collect your bags and head to Arrivals — look for your name sign.",
+    "internationalHint": "After immigration and baggage, head to Arrivals — look for your name sign.",
     "step1Title": "Collect your luggage",
     "step1Body": "Pick up your bags after landing. International arrivals go through immigration first.",
-    "step2Title": "Go to your exit door",
-    "step2Body": "Domestic: Door 15. International: Door 16. Follow the Arrivals signs.",
-    "step3Title": "Look to your left",
-    "step3Body": "After you come out, look left. That is the meeting point.",
+    "step2Title": "Go to Arrivals",
+    "step2Body": "Follow the Arrivals signs to the passenger meeting area.",
+    "step3Title": "Look for your name sign",
+    "step3Body": "Your driver waits at the meeting point with your name on a sign.",
     "step4Title": "Meet your driver",
-    "step4Body": "Look for your name on the welcome sign. We help with luggage and walk you to the car.",
-    "domesticImageAlt": "Krabi Airport domestic arrival meeting point at Door 15",
+    "step4Body": "We help with luggage and walk you to the car.",
+    "domesticImageAlt": "Phuket Airport arrival meeting point",
     "feature1": "Meet & greet",
     "feature2": "Luggage assistance",
     "feature3": "Private transfer",
@@ -124,7 +124,7 @@
     "privateTransfer": "Private Transfer Service",
     "serviceMeta": "Private transfer",
     "startFrom": "From",
-    "heroBody": "Private transfer from Krabi Airport to hotels, beaches, piers and nearby provinces. Special promotion if you book round trip —",
+    "heroBody": "Private transfer from Phuket Airport to hotels, beaches, piers and nearby provinces — based in Phuket. Special promotion if you book round trip —",
     "discount": "Discount 5%",
     "onReturn": "on return trips.",
     "bullet1": "Instant price estimate",
@@ -134,14 +134,14 @@
     "servicesTitle": "Transfer Services",
     "servicesSubtitle": "Professional door-to-door service across Southern Thailand",
     "serviceCardDesc": "Reliable transfers with instant e-Voucher",
-    "promoAirportAlt": "Book Krabi airport transfer — from ฿250, 24-hour service",
+    "promoAirportAlt": "Book Phuket airport transfer — from ฿250, 24-hour service",
     "contactTitle": "Contact Us",
     "contactBody": "Book a transfer or ask about a custom route. Call, LINE, or email us anytime.",
     "whyTitle": "Why phuketlinkstaxi-tour?",
     "feature1Title": "Complete Route Network",
     "feature1Desc": "Every airport, pier, hotel, beach & attraction connected across Southern Thailand.",
     "feature2Title": "Real Fleet Photos",
-    "feature2Desc": "7 vehicle classes from Economy Sedan to Mini Bus with full specifications.",
+    "feature2Desc": "7 vehicle classes from Economy Taxi to Mini Bus with full specifications.",
     "feature3Title": "Transparent Pricing",
     "feature3Desc": "See exact prices before you book — no hidden fees, tolls included.",
     "feature4Title": "One Booking, All Trips",
@@ -160,8 +160,8 @@
     "fleetFilter16": "1–6 seats",
     "fleetFilter18": "1–8 seats",
     "fleetFilterGroup": "Group / Bus",
-    "articlesTitle": "Travel Articles",
-    "articlesSubtitle": "Guides for airport, beach, pier, and inter-province transfers",
+    "articlesTitle": "Phuket Travel Articles",
+    "articlesSubtitle": "Beach views, viewpoints, and transfers from Phuket Airport",
     "travelHubsTitle": "Travel Intelligence",
     "travelHubsSubtitle": "Tours, boat times, and destination tips — then book your transfer",
     "toursDesc": "Day trips to Phi Phi, 4 Islands, Hong Island, and more.",
@@ -275,7 +275,7 @@
     "pickup": "Pickup Location",
     "dropoff": "Drop-off Location",
     "placeNameLabel": "Hotel or airport name",
-    "placeNamePlaceholder": "e.g. Krabi Airport or the hotel name",
+    "placeNamePlaceholder": "e.g. Phuket Airport or the hotel name",
     "hotelNearby": "Hotels",
     "hotelPopular": "Popular hotels",
     "hotelSeeAll": "See all",
@@ -325,9 +325,9 @@
     "phInfants": "0",
     "phNotes": "Child seat, extra stops, etc.",
     "paymentTitle": "Payment",
-    "paymentSubtitle": "Choose how to pay — all methods are available for your booking",
-    "paymentSubtitleTransfer": "Bank transfer or PromptPay — upload your slip to confirm",
-    "paymentSubtitleRental": "Choose a payment plan: tiered deposit or pay in full — balance due later",
+    "paymentSubtitle": "Pay 100% in cash to the driver at pickup in Phuket",
+    "paymentSubtitleTransfer": "Pay 100% in cash to the driver at pickup in Phuket",
+    "paymentSubtitleRental": "Pay 100% in cash to the driver at pickup in Phuket",
     "summaryHotel": "Hotel",
     "summaryTitle": "Booking Summary",
     "summarySubtitle": "Review before confirming",
@@ -339,12 +339,12 @@
     "bankTransfer": "Bank Transfer",
     "card": "Credit / Debit Card",
     "promptpay": "PromptPay",
-    "cash": "Cash to driver",
+    "cash": "Cash on arrival (100%)",
     "confirmBooking": "Confirm Booking",
     "confirmBank": "Confirm booking (awaiting transfer)",
     "confirmCard": "Confirm booking (awaiting card verification)",
     "confirmPromptPay": "Confirm booking (awaiting PromptPay verification)",
-    "confirmCash": "Confirm cash booking",
+    "confirmCash": "Confirm booking — pay 100% on arrival",
     "cancelPolicyNote": "Free cancellation until {hours} hours before pickup. After that a {percent}% fee applies.",
     "noShowPolicyNote": "No-show fee is {percent}% of the booking amount.",
     "refundPolicyNote": "Refunds are processed within {days} business days after approval.",
@@ -363,9 +363,9 @@
     "depositStepRefund": "Deposit is refunded after car return and inspection.",
     "airportTitle": "Airport transfer",
     "depositNote": "Car rental security deposit: small car ฿3,000 · large car ฿5,000. Online booking deposit uses tiers: ≤฿1,000 → ฿200; ฿1,001–฿2,999 → ฿500; ≥฿3,000 → ฿1,000. Remaining balance is paid later. Security deposit refunded after return and inspection.",
-    "airportTransferNote": "Free Krabi Airport pickup & drop-off for car rental customers.",
+    "airportTransferNote": "Free Phuket Airport pickup & drop-off for car rental customers.",
     "processing": "Processing...",
-    "demoNote": "Pay-to-driver needs staff confirmation before e-voucher · online transfers are verified by our team",
+    "demoNote": "Pay 100% in cash on arrival in Phuket — confirm now and our team will follow up",
     "at": "at",
     "toastCustomer": "Please complete all customer details",
     "toastPassengerCount": "Please enter at least 1 adult",
@@ -409,9 +409,9 @@
         "detail": "Minimum 3 hours — flexible stops within your charter period."
       }
     },
-    "paymentSubtitlePlans": "Choose pay to driver, deposit, or pay in full — then complete payment details",
+    "paymentSubtitlePlans": "Pay 100% in cash to the driver at pickup in Phuket",
     "payAtPickup": "Pay at pickup",
-    "balanceDueDriver": "Pay ฿{amount} in cash to the driver at pickup",
+    "balanceDueDriver": "Pay 100% on arrival — ฿{amount} in cash to the driver at pickup in Phuket",
     "paymentPlanLabel": "Payment plan:",
     "confirmPayDriver": "Send booking request (pay the driver)",
     "depositStepAdvanceTier": "Online deposit tiers: ≤฿1,000 → ฿200 · ฿1,001–฿2,999 → ฿500 · ≥฿3,000 → ฿1,000.",
@@ -425,7 +425,7 @@
     "faq": "FAQ",
     "reviews": "Customer Reviews",
     "contact": "Contact Us",
-    "articles": "Travel Articles",
+    "articles": "Phuket Travel Articles",
     "tours": "Tours",
     "boatSchedules": "Boat Schedules",
     "travelInfo": "Travel Info",
@@ -433,7 +433,7 @@
     "priceListSubtitle": "Transparent rates for transfers and daily rental",
     "reviewsSubtitle": "Real feedback from travelers across Southern Thailand",
     "contactSubtitle": "Have questions? Our team is ready to help with your Southern Thailand travel plans.",
-    "articlesSubtitle": "Guides for airport, beach, pier, and inter-province transfers",
+    "articlesSubtitle": "Beach views, viewpoints, and transfers from Phuket Airport",
     "toursSubtitle": "Day trips and island experiences around Krabi",
     "boatSchedulesSubtitle": "Mock ferry and speedboat departure times",
     "travelInfoSubtitle": "Practical tips for popular Southern Thailand destinations"
@@ -462,7 +462,7 @@
       },
       "4": {
         "q": "What payment methods do you accept?",
-        "a": "We accept bank transfer, credit/debit cards, and PromptPay during online booking (demo uses mock payment data). You can also pay the driver in cash (THB) if arranged in advance."
+        "a": "Pay 100% in cash (THB) to the driver at pickup in Phuket. No online deposit is required."
       },
       "5": {
         "q": "What is your cancellation policy?",
@@ -482,7 +482,7 @@
       },
       "9": {
         "q": "What documents and deposit are needed for car rental?",
-        "a": "Please prepare an ID card or driver’s license, round-trip flight tickets in your name, and a reachable phone number. Security deposit is ฿3,000 for small cars and ฿5,000 for large cars. Pay ฿500 in advance when the car is confirmed; pay the rental fee and remaining deposit on contract day. The deposit is refunded after return and inspection. Free Krabi Airport pickup and drop-off is included."
+        "a": "Please prepare an ID card or driver’s license, round-trip flight tickets in your name, and a reachable phone number. Security deposit is ฿3,000 for small cars and ฿5,000 for large cars. Pay ฿500 in advance when the car is confirmed; pay the rental fee and remaining deposit on contract day. The deposit is refunded after return and inspection. Free Phuket Airport pickup and drop-off is included."
       }
     },
     "policies": {
@@ -512,7 +512,7 @@
       },
       "payment": {
         "title": "Payment",
-        "content": "Pay online via card/transfer or cash to driver in THB. Prices are all-inclusive unless stated otherwise."
+        "content": "Pay 100% in cash (THB) to the driver at pickup in Phuket. Prices are all-inclusive unless stated otherwise."
       },
       "cancellation": {
         "title": "Cancellation",
@@ -524,7 +524,7 @@
       },
       "rental-deposit": {
         "title": "Car rental deposit",
-        "content": "Small cars: ฿3,000 deposit. Large cars: ฿5,000 deposit. After confirmation, pay ฿500 advance deposit first. Pay rental fee and remaining deposit on contract day. Deposit is refunded after car return and inspection. Free Krabi Airport pickup & drop-off."
+        "content": "Small cars: ฿3,000 deposit. Large cars: ฿5,000 deposit. After confirmation, pay ฿500 advance deposit first. Pay rental fee and remaining deposit on contract day. Deposit is refunded after car return and inspection. Free Phuket Airport pickup & drop-off."
       }
     }
   },
@@ -534,47 +534,47 @@
     "items": {
       "1": {
         "country": "United Kingdom",
-        "comment": "Smooth transfer from Krabi Airport to Ao Nang. Driver was waiting with a sign, car was clean and comfortable.",
-        "route": "KBV Airport → Ao Nang Beach"
+        "comment": "Smooth transfer from Phuket Airport to Patong. Driver was waiting with a sign, car was clean and comfortable.",
+        "route": "Phuket Airport → Patong Beach"
       },
       "2": {
         "country": "Germany",
-        "comment": "Booked round-trip to Railay Beach. Excellent communication and punctual service both ways.",
-        "route": "KBV Airport ↔ Railay Beach"
+        "comment": "Booked round-trip from Phuket Airport to Kata. Excellent communication and punctual service both ways.",
+        "route": "Phuket Airport ↔ Kata Beach"
       },
       "3": {
         "country": "Japan",
         "comment": "VIP van for our family of 6 was perfect. Kids loved the cold towels and snacks!",
-        "route": "KBV Airport → Centara Grand"
+        "route": "Phuket Airport → Laguna Phuket"
       },
       "4": {
         "country": "Italy",
-        "comment": "Good value inter-province transfer to Phuket. Slightly delayed due to traffic but driver kept us informed.",
-        "route": "Krabi → Phuket Airport"
+        "comment": "Good value transfer from Phuket Airport to Kamala. Slightly delayed due to traffic but driver kept us informed.",
+        "route": "Phuket Airport → Kamala Beach"
       },
       "5": {
         "country": "Australia",
-        "comment": "Hotel pickup to the pier was spot on. Driver helped with bags and timed everything for our Phi Phi ferry.",
-        "route": "Ao Nang Hotel → Ao Nang Pier"
+        "comment": "Hotel pickup to the pier was spot on. Driver helped with bags and timed everything for our ferry.",
+        "route": "Patong Hotel → Rassada Pier"
       },
       "6": {
         "country": "France",
-        "comment": "Booked a beach transfer to Railay via the pier. Clear updates on LINE and a clean van for our luggage.",
-        "route": "Krabi Town → Railay Pier"
+        "comment": "Booked a beach transfer around Phuket. Clear updates on LINE and a clean van for our luggage.",
+        "route": "Phuket Town → Rawai Beach"
       },
       "7": {
         "country": "Thailand",
-        "comment": "Used them for multi-day trips around Krabi. Easy booking, fair price, and drivers always on time.",
-        "route": "Daily Charter · Krabi"
+        "comment": "Used them for multi-day trips around Phuket. Easy booking, fair price, and drivers always on time.",
+        "route": "Daily Charter · Phuket"
       }
     }
   },
   "Transfer": {
-    "fromEco": "Economy Sedan from",
+    "fromEco": "Economy Taxi from",
     "book": "Book",
     "bookRoute": "Book this route",
     "popularRoutes": "Popular routes",
-    "popularRoutesHint": "Sample fares for Economy Sedan. Final price depends on vehicle and date.",
+    "popularRoutesHint": "Sample fares for Economy Taxi. Final price depends on vehicle and date.",
     "route": "Route",
     "distance": "Distance",
     "duration": "Duration",
@@ -587,8 +587,8 @@
     "howSubtitle": "Three simple steps from quote to pickup.",
     "step1Title": "Choose your route",
     "step1Body": "Select pickup, drop-off, date, and vehicle.",
-    "step2Title": "Confirm & pay",
-    "step2Body": "Pay securely and receive your e-Voucher with QR.",
+    "step2Title": "Confirm booking",
+    "step2Body": "Confirm to get your e-Voucher — pay 100% in cash on arrival in Phuket.",
     "step3Title": "Meet your driver",
     "step3Body": "Driver details arrive before pickup. Relax and ride.",
     "includedTitle": "What’s included",
@@ -617,9 +617,9 @@
   "TransferPages": {
     "airport-transfer": {
       "title": "Airport Transfer",
-      "subtitle": "Private transfers to and from Krabi and Southern Thailand airports",
-      "intro": "Flight-timed pickups with meet & greet options, luggage space, and direct rides to hotels, beaches, and piers.",
-      "tip": "Share your flight number when booking. Krabi Airport meeting points: domestic Door 15, international Door 16 — look left after you exit.",
+      "subtitle": "Private transfers from Phuket Airport and across Southern Thailand",
+      "intro": "Based in Phuket — flight-timed pickups with meet & greet options, luggage space, and direct rides to hotels, beaches, and piers.",
+      "tip": "Share your flight number when booking. At Phuket Airport, your driver waits at arrivals with a name sign.",
       "benefit1": "Flight monitoring and flexible waiting time",
       "benefit2": "Meet & greet at arrivals on request",
       "benefit3": "Space for suitcases — sedan to van options",
@@ -630,19 +630,19 @@
         },
         "2": {
           "q": "Do you offer meet & greet?",
-          "a": "Yes. Add your flight number when booking. At Krabi Airport, domestic arrivals exit Door 15 and international arrivals exit Door 16, then look left — the driver waits with your name on a sign."
+          "a": "Yes. Add your flight number when booking. At Phuket Airport, your driver waits at arrivals with your name on a sign."
         },
         "3": {
           "q": "How much luggage can I bring?",
           "a": "Economy sedans fit about 3 medium bags. For more luggage or a family, choose SUV, van, or VIP van on the booking form."
         },
         "4": {
-          "q": "Can you pick up at Phuket Airport too?",
-          "a": "Yes. We cover Krabi (KBV) and selected Southern Thailand airports including Phuket, with private point-to-point fares."
+          "q": "Do you also cover Krabi and other airports?",
+          "a": "Yes. Our main base is Phuket Airport (HKT), and we also serve Krabi (KBV) and selected Southern Thailand airports with private point-to-point fares."
         },
         "5": {
           "q": "How do I pay for airport transfer?",
-          "a": "Pay online by bank transfer, card, or PromptPay when you book. Cash to the driver can be arranged in advance if needed."
+          "a": "Pay 100% in cash to the driver at pickup in Phuket. No online deposit is required."
         },
         "6": {
           "q": "When do I get driver details?",
@@ -891,11 +891,11 @@
     "bags8": "8 bags",
     "bags10": "10 bags",
     "ECO": {
-      "name": "Economy EV (MG EP)",
+      "name": "Economy Taxi",
       "luggage": "3 bags"
     },
     "PREM": {
-      "name": "Luxury Taxi (Camry)",
+      "name": "Luxury Taxi",
       "luggage": "4 bags"
     },
     "SUV": {
@@ -903,19 +903,19 @@
       "luggage": "6 bags"
     },
     "VAN": {
-      "name": "Van Taxi (Commuter)",
+      "name": "Van Taxi",
       "luggage": "7 bags"
     },
     "VIP": {
-      "name": "Alphard VIP",
+      "name": "VIP Taxi",
       "luggage": "4 bags"
     },
     "SIG": {
-      "name": "Alphard VIP",
+      "name": "VIP Taxi",
       "luggage": "4 bags"
     },
     "EXE": {
-      "name": "VIP Van (New Commuter)",
+      "name": "VIP Van",
       "luggage": "8 bags"
     },
     "BUS": {
@@ -925,7 +925,7 @@
   },
   "Contact": {
     "title": "Contact Us",
-    "subtitle": "Have questions? Our team is ready to help with your Southern Thailand travel plans.",
+    "subtitle": "Based in Phuket — our team is ready to help with airport transfers and travel across Southern Thailand.",
     "sendTitle": "Send a Message",
     "sendSubtitle": "We typically respond within 24 hours",
     "name": "Name",
@@ -963,7 +963,7 @@
     "stepConfirm": "When the car is confirmed, pay a {amount} advance deposit first.",
     "stepContract": "Pay the rental fee and remaining deposit on the contract signing day.",
     "stepRefund": "The security deposit is refunded after you return the car and it passes inspection.",
-    "freeAirport": "Free Krabi Airport pickup & drop-off",
+    "freeAirport": "Free Phuket Airport pickup & drop-off",
     "thanks": "Thank you for choosing our service.",
     "stepConfirmTiers": "Online deposit tiers: ≤฿1,000 → ฿200 · ฿1,001–฿2,999 → ฿500 · ≥฿3,000 → ฿1,000."
   },
@@ -1039,9 +1039,9 @@
     "cardDesc": "Visa, Mastercard — secure card payment.",
     "promptpay": "PromptPay",
     "promptpayDesc": "Scan QR or pay to our PromptPay ID.",
-    "cash": "Cash to driver",
-    "cashDesc": "Pay in Thai Baht when you meet the driver.",
-    "cashNote": "Pay the driver in cash at pickup. The order is issued immediately and our team will follow up.",
+    "cash": "Cash on arrival (100%)",
+    "cashDesc": "Pay the full amount in Thai Baht to the driver at pickup in Phuket.",
+    "cashNote": "Pay 100% in cash on arrival in Phuket. The order is issued immediately and our team will follow up.",
     "transferIntro": "Transfer ฿{amount} to one of the accounts below.",
     "rentalDepositIntro": "Transfer the ฿{amount} deposit to one of the accounts below.",
     "rentalDepositPayToday": "Advance deposit today: ฿{amount}",
@@ -1079,14 +1079,14 @@
     "toastProofFail": "Could not read file. Try a smaller image or PDF.",
     "toastProofSize": "File is too large. Max 1.5 MB.",
     "planTitle": "Payment plan",
-    "planPayDriver": "Pay driver directly",
-    "planPayDriverDesc": "No online payment. Staff must confirm the order before your e-voucher is issued.",
+    "planPayDriver": "Cash on arrival (100%)",
+    "planPayDriverDesc": "Pay the full amount in cash to the driver at pickup in Phuket — no online deposit required.",
     "planDeposit": "Pay deposit",
     "planDepositDesc": "Pay a tiered deposit online now; pay the balance later.",
     "planFull": "Pay in full",
     "planFullDesc": "Pay the full booking amount online now.",
     "channelTitle": "Payment channel",
-    "payDriverNote": "You chose pay to driver. The order is issued now. Our team will follow up with you.",
+    "payDriverNote": "Pay 100% in cash on arrival in Phuket. The order is issued now. Our team will follow up with you.",
     "depositPlanBalance": "Booking total ฿{total} — remaining ฿{balance} due later (driver or contract day).",
     "depositTierNote": "Deposit tiers: ≤฿1,000 → min ฿200 · over ฿1,000 under ฿3,000 → min ฿500 · ฿3,000+ → ฿1,000.",
     "fullPayToday": "Pay in full today ฿{amount}",
@@ -1115,7 +1115,7 @@
     "status": "Status",
     "statusPaid": "Paid",
     "statusAwaiting": "Awaiting bank transfer verification",
-    "statusCash": "Pay driver in cash at pickup",
+    "statusCash": "Pay 100% in cash at pickup in Phuket",
     "account": "Account",
     "transferProof": "Transfer proof",
     "downloadPdf": "Download PDF slip",
@@ -1201,7 +1201,7 @@
     "pleasePrint": "PLEASE PRINT THIS VOUCHER AND PRESENT TO OUR DRIVER !!!",
     "boardBrandMark": "phuketlinkstaxi-tour",
     "boardBrandCompact": "PHUKETLINKSTAXI",
-    "boardWelcomeAirport": "Welcome to Krabi Airport",
+    "boardWelcomeAirport": "Welcome to Phuket Airport",
     "boardWelcomeGeneric": "Welcome",
     "boardWelcomeReturn": "Welcome Returning Client",
     "boardAtPlace": "at {place}",
@@ -1219,8 +1219,8 @@
     "boardBabySeatLabel": "Baby Seat",
     "boardPassengersLabel": "Passengers",
     "boardBookingId": "Booking ID",
-    "boardTagline": "More than a ride — a better Krabi",
-    "boardSignature": "Krabi Awaits You"
+    "boardTagline": "More than a ride — a trusted Phuket transfer",
+    "boardSignature": "Phuket Awaits You"
   },
   "BookingStatus": {
     "title": "Check booking status",
@@ -1312,37 +1312,53 @@
       "Inter Province": "Inter Province"
     },
     "items": {
-      "krabi-airport-transfer-guide": {
-        "title": "Krabi Airport Transfer Guide: Smooth Arrival at KBV",
-        "excerpt": "What to expect after landing at Krabi International Airport, how meet & greet works, and how to book a private transfer with an e-Voucher.",
-        "p1": "Landing at Krabi International Airport (KBV) is the start of your Southern Thailand trip. A private airport transfer helps you skip taxi queues and go straight to your hotel, beach, or pier.",
-        "p2": "With phuketlinkstaxi-tour, your driver tracks the flight and includes free waiting time for airport pickups. You receive an e-Voucher with a QR code right after booking — show it at the meeting point.",
-        "p3": "Popular routes from KBV include Ao Nang Beach, Railay, Centara Grand, and Krabi Town. Choose Economy Sedan for couples or a Van if you travel with family and luggage.",
-        "p4": "Tip: Share your flight number and hotel name when booking so the driver can prepare a name sign and plan the best route around evening traffic."
+      "phuket-airport-to-patong-taxi": {
+        "title": "Phuket Airport to Patong Taxi: Price, Time & How to Book",
+        "excerpt": "A clear guide to Phuket Airport (HKT) to Patong Beach: distance, time, ECO fare, and booking tips.",
+        "p1": "Phuket Airport to Patong is one of the most requested private transfers on the island.",
+        "p2": "About 34 km and 60–70 minutes; ECO from about ฿800.",
+        "p3": "Pre-book for an e-Voucher and meet & greet at Phuket Airport.",
+        "p4": "Tip: Share your flight number and hotel name when booking."
       },
-      "ao-nang-railay-beach-transfer": {
-        "title": "Ao Nang & Railay Beach Transfer Tips",
-        "excerpt": "How to move between Ao Nang, Railay, and nearby resorts with private cars, piers, and the right vehicle for beach bags.",
-        "p1": "Ao Nang is the hub for many Krabi beach stays, while Railay is reached via short pier connections. Planning your transfer in advance keeps the day simple.",
-        "p2": "From the airport or Krabi Town, book a private drop-off to Ao Nang Beach or your hotel. For Railay, we can take you to the pier and help time your boat connection.",
-        "p3": "If you carry snorkel gear or large bags, an SUV or Standard Van gives more space than a sedan. Round-trip bookings also save time on checkout day.",
-        "p4": "Evening returns from the beach can get busy — reserve your pickup time early, especially on weekends and public holidays."
+      "phuket-west-coast-beaches-transfer": {
+        "title": "Phuket West Coast Beaches: Kamala, Karon & Kata",
+        "excerpt": "Airport transfers to Kamala, Karon, and Kata with west-coast beach views.",
+        "p1": "Phuket’s west coast is popular for sunset stays.",
+        "p2": "Kamala is usually closer to the airport; Karon and Kata offer classic beach scenery.",
+        "p3": "Choose a van for families or larger luggage.",
+        "p4": "Share the exact hotel name for a precise drop-off."
       },
-      "pier-transfer-to-phi-phi": {
-        "title": "Pier Transfer to Phi Phi: What Travelers Should Know",
-        "excerpt": "A practical checklist for hotel-to-pier transfers, ferry timing, and luggage tips before heading to Phi Phi.",
-        "p1": "Island days start on land. A reliable pier transfer from your hotel or the airport means you reach Ao Nang Pier or other departure points without rushing.",
-        "p2": "Build in buffer time for check-in and boarding. We recommend arriving at the pier at least 45–60 minutes before ferry departure during peak season.",
-        "p3": "Private vans are ideal for groups sharing the same ferry. Families can request child seats free of charge when booking.",
-        "p4": "After your island trip, book a return pier pickup so a driver is ready when the boat docks — especially useful if you arrive after dark."
+      "private-car-with-driver-phuket": {
+        "title": "Private Car with Driver in Phuket",
+        "excerpt": "When a day charter beats point-to-point taxis for scenic Phuket days.",
+        "p1": "Multiple stops in one day often suit a private car with driver.",
+        "p2": "Combine Big Buddha, viewpoints, and beaches in one trip.",
+        "p3": "Point-to-point suits airport–hotel; charter is more flexible.",
+        "p4": "Ask about packages on the contact page."
       },
-      "krabi-to-phuket-inter-province": {
-        "title": "Krabi to Phuket Inter-Province Transfer",
-        "excerpt": "Compare comfort and timing for the Krabi–Phuket corridor, vehicle options, and when a private transfer beats shared vans.",
-        "p1": "The Krabi–Phuket route is one of the most requested inter-province transfers in Southern Thailand. Private cars give door-to-door timing without multiple stops.",
-        "p2": "Typical journeys connect KBV or Krabi Town with Phuket Airport or Patong. Travel time depends on traffic and whether you start from the airport or town.",
-        "p3": "For longer rides, VIP Van or Mini Bus options offer more space and comfort. Prices are all-inclusive of tolls and parking unless you add waiting time.",
-        "p4": "Book round-trip if you fly into one province and out of the other — one reservation covers both legs with a single e-Voucher flow."
+      "phuket-airport-night-transfer": {
+        "title": "Phuket Airport Night Transfer",
+        "excerpt": "Late arrival at HKT? Night surcharge window and meeting your driver after dark.",
+        "p1": "Late flights are easier with a pre-booked private transfer.",
+        "p2": "Pickups 00:00–04:59 add ฿200 per order.",
+        "p3": "Your driver waits at arrivals with a name sign.",
+        "p4": "Book at least 24 hours ahead when possible."
+      },
+      "phuket-viewpoint-day-transfer": {
+        "title": "Phuket Viewpoint Day Trips",
+        "excerpt": "Scenic stops, Big Buddha, and beaches with a private car.",
+        "p1": "Phuket packs several photo stops into one day.",
+        "p2": "Morning viewpoints, afternoon beach, evening sunset.",
+        "p3": "A private car lets you wait for photos without rushing.",
+        "p4": "Ideal for families and friend groups."
+      },
+      "phuket-pier-island-transfer": {
+        "title": "Phuket Pier Transfer for Island Trips",
+        "excerpt": "Hotel or airport to Phuket piers for island boats.",
+        "p1": "Island days start with getting to the pier on time.",
+        "p2": "Arrive 45–60 minutes before departure in peak season.",
+        "p3": "Book a return pickup, especially after dark.",
+        "p4": "Share your boat time when booking."
       }
     }
   },
@@ -1719,7 +1735,7 @@
       "bank-transfer": "Bank transfer",
       "card": "Card",
       "promptpay": "PromptPay",
-      "cash": "Cash to driver"
+      "cash": "Cash on arrival (100%)"
     },
     "settingsRole": {
       "admin": "Admin",
@@ -1743,7 +1759,7 @@
     "confirmOrder": "Confirm order",
     "orderConfirmDue": "Order total",
     "toastOrderOk": "Order confirmed — voucher can be issued",
-    "planPayDriver": "Pay driver",
+    "planPayDriver": "Cash on arrival (100%)",
     "planDeposit": "Deposit",
     "planFull": "Full payment",
     "settingsAdvanceDepositTiers": "Online deposit is automatic by booking total: <=1000 -> 200 / 1001-2999 -> 500 / >=3000 -> 1000 (not editable)."
